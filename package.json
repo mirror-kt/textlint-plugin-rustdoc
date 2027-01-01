@@ -36,7 +36,7 @@
     "@textlint/ast-node-types": "^15.5.0",
     "@textlint/ast-tester": "^15.5.0",
     "@textlint/types": "^15.5.0",
-    "@types/node": "^25.0.3",
+    "@types/node": "^26.0.0",
     "tsdown": "^0.23.0",
     "typescript": "^7.0.0"
   },
