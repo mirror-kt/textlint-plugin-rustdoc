@@ -1,12 +1,12 @@
-nodeVersion: 25.9.0
+nodeVersion: 26.15.1
 engineStrict: true
 
 allowBuilds:
-  '@keqingmoe/tree-sitter': true
+  "@keqingmoe/tree-sitter": true
   esbuild: true
   tree-sitter-rust: true
 onlyBuiltDependencies:
-  - '@keqingmoe/tree-sitter'
+  - "@keqingmoe/tree-sitter"
   - esbuild
   - tree-sitter-query
   - tree-sitter-rust
