@@ -1,6 +1,6 @@
 {
   "name": "@mirror-kt/textlint-plugin-rustdoc",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "textlint plugin to support rustdoc",
   "type": "module",
   "main": "./dist/index.mjs",
