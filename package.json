@@ -34,7 +34,7 @@
     "@changesets/changelog-github": "^2.0.1",
     "@changesets/cli": "^3.2.0",
     "@textlint/ast-node-types": "^15.5.0",
-    "@textlint/ast-tester": "^15.5.0",
+    "@textlint/ast-tester": "^16.0.0",
     "@textlint/types": "^15.5.0",
     "@types/node": "^25.0.3",
     "tsdown": "^0.23.0",
